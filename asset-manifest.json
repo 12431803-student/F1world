@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/F1world/static/css/main.85ec282a.css",
+    "main.js": "/F1world/static/js/main.ae263711.js",
+    "index.html": "/F1world/index.html",
+    "main.85ec282a.css.map": "/F1world/static/css/main.85ec282a.css.map",
+    "main.ae263711.js.map": "/F1world/static/js/main.ae263711.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.85ec282a.css",
+    "static/js/main.ae263711.js"
+  ]
+}
